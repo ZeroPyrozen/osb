@@ -15,12 +15,12 @@
     "verify:content": "node Scripts/verify-content.mjs"
   },
   "devDependencies": {
-    "@codemirror/commands": "6.11.1",
+    "@codemirror/commands": "6.11.2",
     "@codemirror/lang-javascript": "6.2.5",
     "@codemirror/language": "6.13.1",
-    "@codemirror/lint": "6.9.7",
+    "@codemirror/lint": "6.9.8",
     "@codemirror/state": "6.7.6",
-    "@codemirror/view": "6.43.15",
+    "@codemirror/view": "6.44.2",
     "@fontsource-variable/exo-2": "5.3.0",
     "@fontsource-variable/jetbrains-mono": "5.3.0",
     "@fontsource-variable/open-sans": "5.3.0",
@@ -28,7 +28,7 @@
     "@tailwindcss/cli": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
     "esbuild": "0.28.2",
-    "jsdom": "31.0.0",
+    "jsdom": "31.0.1",
     "tailwindcss": "4.3.5"
   },
   "overrides": {
